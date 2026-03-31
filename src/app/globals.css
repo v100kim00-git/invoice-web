@@ -120,3 +120,20 @@
     @apply bg-background text-foreground;
   }
 }
+
+/* 인쇄 레이아웃 (PDF 다운로드 지원) */
+@media print {
+  .print-hidden {
+    display: none !important;
+  }
+
+  @page {
+    size: A4;
+    margin: 15mm;
+  }
+
+  body {
+    print-color-adjust: exact;
+    -webkit-print-color-adjust: exact;
+  }
+}
